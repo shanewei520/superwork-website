@@ -2,8 +2,8 @@
 
 访问：https://shanewei520.github.io/superwork-website/
 
-- 经典版：网站首页。
-- 动效版：`v2/`，也可使用导航右侧小图标切换。
+- 动效版：默认进入，也可直接访问 `v2/`。
+- 经典版：`?version=classic`，也可使用导航右侧小图标切换。
 - 安装说明：`installation.html`。
 - 安装包：GitHub Releases，当前官网链接为 Mac 内测版 1.5.1。
 
