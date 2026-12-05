@@ -1,0 +1,12 @@
+# SuperWork 官网
+
+访问：https://shanewei520.github.io/superwork-website/
+
+- 经典版：网站首页。
+- 动效版：`v2/`，也可使用导航右侧小图标切换。
+- 安装说明：`installation.html`。
+- 安装包：GitHub Releases，当前官网链接为 Mac 内测版 1.5.1。
+
+纯静态 HTML/CSS/JavaScript，通过 GitHub Pages 的 main 分支根目录发布。
+公网网站的「下载使用」打开安装说明；工作台在安装应用后于本人电脑运行。
+字体授权见 `assets/fonts/Outfit-OFL.txt`。

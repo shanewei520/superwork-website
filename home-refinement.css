@@ -1,0 +1,166 @@
+/* WorkBuddy reference rhythm; SuperWork is a text wordmark in locally hosted Outfit. */
+@font-face {
+  font-family:"SuperWork Outfit";
+  font-style:normal;
+  font-weight:500;
+  font-display:swap;
+  src:url("assets/fonts/outfit-medium.ttf") format("truetype");
+}
+:root { --nav:64px; --gut:120px; --container:1200px; }
+.wrap { width:min(calc(100% - 2 * var(--gut)),1200px); }
+.nav { height:64px; }
+.nav .wrap { width:calc(100% - 80px); max-width:none; }
+main > .hero {
+  height:auto; min-height:0; padding:152px 0 0;
+  background:radial-gradient(ellipse 48% 43% at 6% 62%,#e8fcf2 0%,transparent 100%),radial-gradient(ellipse 48% 43% at 94% 62%,#e9fbf4 0%,transparent 100%);
+}
+main > .hero > .wrap, .hero-text { height:auto; }
+.hero h1 { margin:0; line-height:1.02; }
+.hero .hero-brand {
+  display:block;
+  color:#1a1a1a; font-family:"SuperWork Outfit",Arial,sans-serif;
+  font-size:88px; font-weight:500; line-height:1.02; letter-spacing:-.035em;
+  white-space:nowrap;
+}
+.hero .hero__lead {
+  max-width:560px; margin:24px 0 0!important; padding:0;
+  font-size:16px; font-weight:400; line-height:28px; color:#646464;
+}
+.hero-actions { gap:16px; margin-top:32px; }
+.hero-actions .btn { width:auto; min-width:0; height:48px; min-height:48px; padding:13px 26px; font-size:16px; line-height:22px; }
+.hero-link { min-height:20px; font-size:14px; line-height:20px; color:#00614d; }
+.hero .app-frame {
+  flex:none; width:100%; max-width:992px; height:565px; max-height:none;
+  margin:96px auto 0; border-radius:12px 12px 0 0;
+}
+.hero .app-layout { min-height:531px; }
+.hero:after {
+  content:""; position:absolute; inset:auto 0 0; height:140px; z-index:2;
+  background:linear-gradient(to top,#fff 14%,#fff0 100%); pointer-events:none;
+}
+html main > section:not(.hero) { padding:96px 0 0; }
+html main > .scenarios { padding-top:96px; }
+.eyebrow { padding:6px 14px; font-size:12px; line-height:1; }
+.section-heading { align-items:flex-end; gap:40px; margin:16px 0 0; }
+.section-heading h2 { font-size:60px; font-weight:400; line-height:1.2; letter-spacing:-.035em; }
+.section-heading > p { flex:0 0 400px; max-width:400px; font-size:16px; font-weight:400; line-height:28px; color:#646464; }
+.scene-tabs { margin:40px 0 0; }
+.scene-tabs .tab { padding:8px 22px; min-width:78px; font-size:14px; }
+.scene-stage { margin-top:44px; }
+.scene-panel { min-height:612px; grid-template-columns:360px minmax(0,1fr); border-radius:20px; }
+.scene-copy { padding:24px 40px 24px 48px; }
+.scene-copy h3 { font-size:28px; font-weight:400; line-height:1.55; letter-spacing:0; margin:0; }
+.scene-copy > p { max-width:272px; margin:18px 0 0; font-size:14px; line-height:1.9; color:#646464; }
+.scene-visual { padding:48px 36px; }
+.demo-window { width:100%; max-width:510px; }
+.center-heading h2 { font-size:52px; font-weight:400; line-height:1.2; }
+.center-heading p { max-width:560px; margin:18px auto 0; font-size:16px; line-height:28px; color:#646464; }
+.connection-map { margin-top:56px; }
+html main > .connections { padding:96px 0 0; }
+html main > .control { padding:96px 0 0; background:#fff; }
+.control-grid { margin-top:44px; gap:24px; }
+.control-card h3 { font-size:24px; line-height:1.4; margin:28px 32px 16px; }
+.control-card > p { font-size:14px; line-height:1.9; color:#646464; }
+html main > .questions { padding:96px 0; }
+.faq-heading h2 { font-size:40px; font-weight:400; line-height:1.4; }
+.questions > .wrap { grid-template-columns:40% 60%; }
+.question-list h3 { font-size:17px; line-height:1.6; }
+.question-list p { margin-top:12px; font-size:14px; line-height:1.9; color:#646464; }
+footer.closing { min-height:0; padding-top:120px; }
+.download-content h2 { margin-top:16px; font-size:60px; font-weight:400; line-height:1.2; }
+.download-content > p { margin-top:18px; font-size:16px; line-height:28px; }
+.download-card { margin-top:36px; }
+.footer-bottom { margin-top:96px; }
+@media (max-width:1280px) {
+  :root { --gut:48px; }
+  .hero .hero-brand { font-size:68px; }
+  .hero .app-frame { max-width:900px; height:513px; }
+  .hero .app-layout { min-height:479px; }
+  .scene-panel { grid-template-columns:32% minmax(0,1fr); }
+  .scene-copy { padding:24px 28px 24px 32px; }
+}
+@media (max-width:1024px) {
+  .section-heading { flex-direction:column; align-items:flex-start; gap:20px; }
+  .section-heading h2 { font-size:44px; }
+  .section-heading > p { flex:1 1 auto; max-width:100%; }
+  .center-heading h2 { font-size:36px; }
+  .scene-visual { padding:36px 24px; }
+}
+@media (max-width:768px) {
+  :root { --gut:20px; }
+  .nav .wrap { width:calc(100% - 40px); }
+  .nav.is-open .nav__links { top:64px; }
+  main > .hero { padding-top:104px; }
+  .hero .hero-brand { font-size:clamp(34px,8vw,60px); line-height:1.2; letter-spacing:-.035em; }
+  .hero .hero__lead { max-width:560px; margin-top:16px!important; font-size:14px; line-height:24px; }
+  .hero-actions { width:100%; margin-top:24px; gap:16px; }
+  .hero-actions .btn { width:100%; max-width:320px; font-size:16px; }
+  .hero-link { min-height:24px; }
+  .hero .app-frame { margin-top:48px; max-width:900px; height:370px; }
+  .hero .app-layout { min-height:336px; }
+  .hero:after { height:80px; }
+  html main > section:not(.hero),html main > .scenarios,html main > .connections,html main > .control { padding:56px 0 0; }
+  .section-heading { display:flex; margin-top:16px; gap:20px; }
+  .section-heading h2 { font-size:32px; }
+  .section-heading > p { margin:0; font-size:14px; line-height:24px; }
+  .scene-tabs { margin-top:24px; width:max-content; max-width:100%; }
+  .scene-tabs .tab { min-width:64px; padding:8px 16px; min-height:44px; }
+  .scene-stage { margin-top:24px; }
+  .scene-panel { grid-template-columns:1fr; min-height:0; }
+  .scene-copy { padding:32px 28px; }
+  .scene-copy h3 { font-size:22px; line-height:1.55; }
+  .scene-copy h3 br { display:block; }
+  .scene-copy > p { max-width:100%; margin-top:12px; font-size:13px; line-height:1.9; }
+  .scene-visual { min-height:0; padding:28px; }
+  .center-heading h2 { font-size:26px!important; max-width:100%; line-height:1.3; }
+  .center-heading p { margin-top:12px; font-size:14px; line-height:24px; }
+  .connection-map { margin-top:28px; }
+  .control-grid { margin-top:24px; }
+  .control-card h3 { margin:24px 24px 12px; font-size:20px; }
+  .control-card > p { font-size:13px; }
+  html main > .questions { padding:56px 0; }
+  main > section.questions > .wrap:not(.grid) { grid-template-columns:1fr; gap:32px; }
+  .faq-heading h2 { font-size:28px; }
+  .question-list h3 { font-size:15px; }
+  .question-list p { font-size:13px; }
+  footer.closing { padding-top:48px; }
+  .download-content h2 { font-size:28px; margin-top:16px; }
+  .download-content > p { margin-top:12px; font-size:14px; line-height:24px; }
+  .download-card { margin-top:24px; }
+  .footer-bottom { margin-top:56px; }
+}
+@media (max-width:360px) {
+  .nav .wrap { width:calc(100% - 32px); }
+  .scene-tabs { width:100%; }
+  .scene-tabs .tab { min-width:0; padding-inline:12px; }
+  .scene-visual { padding:24px 16px; }
+}
+
+/* A compact download action, balanced with the rest of the page. */
+footer.closing { padding-top:88px; }
+.download-content > .eyebrow { padding:5px 11px; font-size:11px; }
+.download-content > .eyebrow > span { font-size:10px; }
+.download-content h2 { margin-top:20px; font-size:42px; line-height:1.3; letter-spacing:-.035em; }
+.download-content > p { margin-top:16px; font-size:14px; line-height:24px; }
+.download-content .download-card {
+  width:280px; min-width:0; max-width:100%; margin-top:28px;
+  min-height:76px; padding:16px 18px; gap:12px; border-radius:12px;
+}
+.download-card .apple-icon { width:28px; height:32px; flex:none; }
+.download-card > span { gap:5px; }
+.download-card b { font-size:15px; line-height:21px; }
+.download-card small { font-size:11px; line-height:16px; white-space:nowrap; }
+.download-card > .icon { width:16px; height:16px; }
+.download-meta { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:8px 20px; margin-top:12px; }
+.download-meta .download-version { margin:0; gap:8px; font-size:11px; line-height:20px; }
+.download-meta .install-link { margin:0; min-height:36px; font-size:11px; line-height:20px; }
+.footer-bottom { margin-top:72px; padding-top:32px; }
+@media (max-width:768px) {
+  footer.closing { padding-top:56px; }
+  .download-content h2 { margin-top:18px; font-size:30px; }
+  .download-content > p { max-width:300px; margin-top:14px; font-size:13px; line-height:24px; }
+  .download-content .download-card { margin-top:24px; }
+  .download-meta { gap:6px 18px; }
+  .download-meta .install-link { min-height:44px; }
+  .footer-bottom { margin-top:48px; padding-top:28px; }
+}
