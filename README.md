@@ -4,7 +4,7 @@
 
 复杂的重复工作，交给 SuperWork 一键处理，从填写报销、待办处理、周报汇总、招聘跟进等，重复的工作，点一下就好。
 
-[打开官网](https://shanewei520.github.io/superwork/) · [下载安装包](https://github.com/shanewei520/superwork-website/releases/tag/v1.5.9) · [安装与使用指引](https://shanewei520.github.io/superwork/installation.html)
+[打开官网](https://shanewei520.github.io/superwork/) · [下载安装包](https://github.com/shanewei520/superwork-website/releases/tag/v1.5.10) · [安装与使用指引](https://shanewei520.github.io/superwork/installation.html)
 
 ## 能帮你做什么
 
@@ -17,18 +17,18 @@
 
 ## 下载与开始使用
 
-当前内测版本：Mac **1.5.9** / Windows **1.5.9-win.1**。
+当前内测版本：Mac **1.5.10** / Windows **1.5.10-win.1**。
 
 | 平台 | 系统要求 | 下载 |
 | --- | --- | --- |
-| Mac | Apple 芯片，macOS 13 及以上 | [下载 Mac 安装包](https://github.com/shanewei520/superwork-website/releases/download/v1.5.9/SuperWork-1.5.9-Mac-AppleSilicon.dmg) |
-| Windows | Intel / AMD x64，Windows 10 1809（17763）及以上或 Windows 11 | [下载 Windows 安装包](https://github.com/shanewei520/superwork-website/releases/download/v1.5.9/SuperWork-1.5.9-win.1-Windows-x64-Setup.exe) |
+| Mac | Apple 芯片，macOS 13 及以上 | [下载 Mac 安装包](https://github.com/shanewei520/superwork-website/releases/download/v1.5.10/SuperWork-1.5.10-Mac-AppleSilicon.dmg) |
+| Windows | Intel / AMD x64，Windows 10 1809（17763）及以上或 Windows 11 | [下载 Windows 安装包](https://github.com/shanewei520/superwork-website/releases/download/v1.5.10/SuperWork-1.5.10-win.1-Windows-x64-Setup.exe) |
 
 1. 下载对应平台的安装包，按[安装指引](https://shanewei520.github.io/superwork/installation.html)完成安装。
 2. 用本人账号连接需要的邮箱、业务系统、飞书或模型服务，并具备相应内网和业务权限。
 3. 选择工作场景，保存处理规则，开始执行任务。
 
-安装包自带运行环境，不包含开发者个人账号、登录资料或业务数据。当前为内测版；签名说明、验证范围及更新内容见[版本说明](https://github.com/shanewei520/superwork-website/releases/tag/v1.5.9)。
+安装包自带运行环境，不包含开发者个人账号、登录资料或业务数据。当前为内测版；签名说明、验证范围及更新内容见[版本说明](https://github.com/shanewei520/superwork-website/releases/tag/v1.5.10)。
 
 ## 官网与仓库
 
