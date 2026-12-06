@@ -26,3 +26,6 @@ footer.closing{padding-top:80px;padding-bottom:0}footer.closing>.wrap{display:bl
 /* Wrap the introduction at phrase boundaries, keeping Chinese terms intact. */
 .hero .hero__lead{text-wrap:balance}
 .hero__lead .copy-phrase{display:inline-block;white-space:nowrap}
+
+/* Keep the introduction in three semantic lines; phrases wrap intact on small screens. */
+.hero__lead .hero-copy-line{display:block}
