@@ -20,7 +20,10 @@
     panel.style.width = width + 'px';
     panel.style.maxHeight = Math.max(120, innerHeight - edge * 2) + 'px';
     let x = trigger.right + gap, y = trigger.top;
-    if (x + width > innerWidth - edge) {
+    if (control.classList.contains('sw-download--compact')) {
+      x = trigger.right - width;
+      y = Math.max(trigger.bottom + gap, control.closest('header')?.getBoundingClientRect().bottom || 0);
+    } else if (x + width > innerWidth - edge) {
       x = trigger.left - width - gap;
       if (x < edge) { x = trigger.left; y = trigger.bottom + gap; }
     }
@@ -39,22 +42,23 @@
   }
   for (const control of controls) {
     const primary = control.querySelector('[data-sw-primary]'), panel = panels.get(control);
+    const compact = control.classList.contains('sw-download--compact');
     control.dataset.enhanced = 'true'; close(control); document.body.append(panel);
     let leaveTimer;
     for (const option of panel.querySelectorAll('[data-sw-platform]')) {
       option.querySelector('.sw-download-current').hidden = option.dataset.swPlatform !== current;
-      if (option.dataset.swPlatform === current) {
+      if (option.dataset.swPlatform === current && primary.tagName === 'A') {
         primary.href = option.href; primary.download = option.download;
       }
     }
-    control.addEventListener('pointerenter', () => { clearTimeout(leaveTimer); if (fine.matches) open(control); });
+    control.addEventListener('pointerenter', () => { clearTimeout(leaveTimer); if (fine.matches && !compact) open(control); });
     for (const element of [control, panel]) {
       element.addEventListener('pointerenter', () => clearTimeout(leaveTimer));
-      element.addEventListener('pointerleave', () => { if (fine.matches) leaveTimer = setTimeout(() => close(control), 180); });
+      element.addEventListener('pointerleave', () => { if (fine.matches && !compact) leaveTimer = setTimeout(() => close(control), 180); });
       element.addEventListener('focusout', event => { if (event.relatedTarget && !control.contains(event.relatedTarget) && !panel.contains(event.relatedTarget)) close(control); });
     }
     primary.addEventListener('click', event => {
-      if (!current || mobile || !fine.matches) { event.preventDefault(); control.dataset.open === 'true' ? close(control) : open(control); }
+      if (compact || !current || mobile || !fine.matches) { event.preventDefault(); control.dataset.open === 'true' ? close(control) : open(control); }
     });
     control.addEventListener('keydown', event => {
       if (event.key === 'Escape') { event.preventDefault(); close(control, true); }
