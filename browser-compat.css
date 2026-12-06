@@ -1,0 +1,268 @@
+.container {
+  width: calc(100% - var(--gutter)*2);
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.wrap {
+  width: calc(100% - var(--gut)*2);
+  max-width: 1320px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.unified-header {
+  top: 0;
+  right: 0;
+  left: 0;
+}
+.unified-header .unified-bar,
+.footer-version-switch {
+  width: calc(100% - 96px);
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.unified-header.menu-open .nav-links {
+  top: 68px;
+  right: 0;
+  left: 0;
+}
+.hero-atmosphere {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+.hero-atmosphere:before {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 38%;
+}
+.flow-lines,
+.particle-canvas,
+.trust-contours {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+.scanner-beam {
+  top: 0;
+  bottom: 0;
+  left: 0;
+}
+.work-stage:before {
+  top: -10%;
+  right: -10%;
+  bottom: -10%;
+  left: -10%;
+}
+.vault-halo {
+  top: 14%;
+  right: 17%;
+  bottom: 14%;
+  left: 17%;
+}
+.lock-glint {
+  top: -30%;
+  right: -30%;
+  bottom: -30%;
+  left: -30%;
+}
+.tool-node > span:after {
+  top: -6px;
+  right: -6px;
+  bottom: -6px;
+  left: -6px;
+}
+.legacy-css-math .hero-copy h1 {
+  font:
+    500 88px/1 Outfit,
+    Arial,
+    sans-serif;
+}
+.legacy-css-math .cinematic-section h2 {
+  font-size: 50px;
+}
+.legacy-css-math .trust-heading h2 {
+  font-size: 46px;
+}
+.legacy-css-math .finale-wordmark {
+  font:
+    500 148px/1 Outfit,
+    Arial,
+    sans-serif;
+}
+.legacy-css-math .finale h2 {
+  font-size: 40px;
+}
+.legacy-css-math .download-content > .closing-wordmark {
+  font:
+    500 100px/1.05 "SuperWork Outfit",
+    Arial,
+    sans-serif;
+}
+.legacy-css-math .download-content h2 {
+  font-size: 38px;
+}
+.legacy-css-math .install-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 120px 32px 80px;
+}
+.no-flex-gap .unified-header .brand img {
+  margin-right: 9px;
+}
+.no-flex-gap .unified-header .nav-links > a + a {
+  margin-left: 36px;
+}
+.no-flex-gap .unified-header .header-actions > * + * {
+  margin-left: 8px;
+}
+.no-flex-gap .unified-header .menu-toggle span + span {
+  margin-top: 6px;
+}
+.no-flex-gap .sw-download-main > svg {
+  margin-left: 7px;
+}
+.no-flex-gap .sw-download-option > svg {
+  margin-right: 16px;
+}
+.no-flex-gap .sw-download-name small {
+  margin-top: 5px;
+}
+.no-flex-gap .release > span {
+  margin-right: 8px;
+}
+.no-flex-gap .traffic-lights i + i {
+  margin-left: 5px;
+}
+.no-flex-gap .input-ticket > .file-symbol {
+  margin-right: 11px;
+}
+.no-flex-gap .execution-row > div {
+  margin-left: 13px;
+}
+.no-flex-gap .execution-row small {
+  margin-top: 6px;
+}
+.no-flex-gap .work-tabs button + button {
+  margin-left: 34px;
+}
+.no-flex-gap .source-file > svg {
+  margin-right: 15px;
+}
+.no-flex-gap .organized-row > span {
+  margin-right: 13px;
+}
+.no-flex-gap .mini-brand img {
+  margin-right: 8px;
+}
+.no-flex-gap .tool-node > span {
+  margin-right: 13px;
+}
+.no-flex-gap .trust-orbit-label i {
+  margin-right: 8px;
+}
+.no-flex-gap .footer-row > div > a + a {
+  margin-left: 32px;
+}
+.no-flex-gap .download-meta > a {
+  margin-left: 18px;
+}
+.no-flex-gap .footer-version-switch > a + a {
+  margin-left: 16px;
+}
+@media (max-width: 1180px) {
+  .unified-header .unified-bar {
+    width: calc(100% - 72px);
+  }
+  .no-flex-gap .unified-header .nav-links > a + a {
+    margin-left: 26px;
+  }
+  .legacy-css-math .hero-copy h1 {
+    font-size: 72px;
+  }
+}
+@media (max-width: 960px) {
+  .no-flex-gap .unified-header .nav-links > a + a {
+    margin-left: 23px;
+  }
+  .legacy-css-math .hero-copy h1 {
+    font-size: 86px;
+  }
+}
+@media (max-width: 700px) {
+  .unified-header .unified-bar,
+  .footer-version-switch {
+    width: calc(100% - 48px);
+  }
+  .no-flex-gap .unified-header .brand img {
+    margin-right: 8px;
+  }
+  .no-flex-gap .unified-header .header-actions > * + * {
+    margin-left: 5px;
+  }
+  .no-flex-gap .unified-header .nav-links > a + a {
+    margin-left: 0;
+  }
+  .no-flex-gap .work-tabs button + button {
+    margin-left: 12px;
+  }
+  .no-flex-gap .sw-download-option > svg {
+    margin-right: 12px;
+  }
+  .no-flex-gap .footer-row > div > a + a {
+    margin-left: 0;
+  }
+  .legacy-css-math .hero-copy h1 {
+    font-size: 72px;
+  }
+  .hero-lockup .hero-claim > span {
+    font-size: 27px;
+    font-size: 8.333333cqw;
+  }
+  .legacy-css-math .cinematic-section h2,
+  .legacy-css-math .trust-heading h2 {
+    font-size: 34px;
+  }
+  .legacy-css-math .finale-wordmark {
+    font-size: 16vw;
+  }
+  .legacy-css-math .finale h2 {
+    font-size: 25px;
+  }
+  .legacy-css-math .hero .hero-brand {
+    font-size: 10.5vw;
+  }
+  .legacy-css-math .download-content > .closing-wordmark {
+    font-size: 13.5vw;
+  }
+  .legacy-css-math .download-content h2 {
+    font-size: 32px;
+  }
+}
+@media (max-width: 390px) {
+  .unified-header .unified-bar,
+  .footer-version-switch {
+    width: calc(100% - 40px);
+  }
+  .no-flex-gap .unified-header .brand img {
+    margin-right: 6px;
+  }
+  .no-flex-gap .unified-header .header-actions > * + * {
+    margin-left: 4px;
+  }
+  .legacy-css-math .hero-copy h1 {
+    font-size: 64px;
+  }
+  .hero-lockup .hero-claim > span {
+    font-size: 23px;
+    font-size: 8.333333cqw;
+  }
+  .legacy-css-math .cinematic-section h2,
+  .legacy-css-math .trust-heading h2 {
+    font-size: 30px;
+  }
+}
