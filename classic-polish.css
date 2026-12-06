@@ -27,5 +27,5 @@ footer.closing{padding-top:80px;padding-bottom:0}footer.closing>.wrap{display:bl
 .hero .hero__lead{text-wrap:balance}
 .hero__lead .copy-phrase{display:inline-block;white-space:nowrap}
 
-/* Keep the introduction in three semantic lines; phrases wrap intact on small screens. */
+/* Keep the introduction in two semantic lines; phrases wrap intact on small screens. */
 .hero__lead .hero-copy-line{display:block}
