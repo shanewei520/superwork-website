@@ -1,16 +1,5 @@
 (() => {
-  "use strict";
-  const siteRoot = new URL(".", document.currentScript.src);
-  const current = new URL(location.href);
-  const isHome = current.pathname === siteRoot.pathname || current.pathname === new URL("index.html", siteRoot).pathname;
-  if (isHome && current.searchParams.get("version") !== "classic") {
-    const motion = new URL("v2/", siteRoot);
-    const anchors = { scenarios: "scenes", connections: "process", questions: "control" };
-    const anchor = current.hash.slice(1);
-    motion.hash = anchors[anchor] || anchor;
-    location.replace(motion.href);
-    return;
-  }
+  'use strict';
   const navigation = performance.getEntriesByType("navigation")[0];
   if ((navigation == null ? void 0 : navigation.type) !== "reload") return;
   history.scrollRestoration = "manual";
