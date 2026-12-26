@@ -19,11 +19,11 @@
 
 ## 下载与开始使用
 
-当前版本：Mac **1.5.107** / Windows **1.5.82-win.3**。
+当前版本：Mac **1.5.108** / Windows **1.5.82-win.3**。
 
 | 平台 | 系统要求 | 下载 |
 | --- | --- | --- |
-| Mac | Apple 芯片，macOS 13 及以上 | [下载 Mac 安装包](https://github.com/shanewei520/superwork-website/releases/download/v1.5.107/SuperWork-1.5.107-Mac-AppleSilicon.dmg) |
+| Mac | Apple 芯片，macOS 13 及以上 | [下载 Mac 安装包](https://github.com/shanewei520/superwork-website/releases/download/v1.5.108/SuperWork-1.5.108-Mac-AppleSilicon.dmg) |
 | Windows | Intel / AMD x64，Windows 10 1809（17763）及以上或 Windows 11 | [下载 Windows 安装包](https://github.com/shanewei520/superwork-website/releases/download/v1.5.82-win.3/SuperWork-1.5.82-win.3-Windows-x64-Setup.exe) |
 
 1. 下载对应平台的安装包，按[安装指引](https://shanewei520.github.io/superwork/installation.html)完成安装。
