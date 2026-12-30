@@ -19,18 +19,18 @@
 
 ## 下载与开始使用
 
-当前版本：Mac **1.6.62** / Windows **1.6.62-win.1**。
+当前版本：Mac **1.6.82** / Windows **1.6.82-win.1**。
 
 | 平台 | 系统要求 | 下载 |
 | --- | --- | --- |
-| Mac | Apple 芯片，macOS 13 及以上 | [下载 Mac 安装包](https://github.com/shanewei520/superwork-website/releases/download/v1.6.62/SuperWork-1.6.62-Mac-AppleSilicon.dmg) |
-| Windows | Intel / AMD x64，Windows 10 1809（17763）及以上或 Windows 11 | [下载 Windows 安装包](https://github.com/shanewei520/superwork-website/releases/download/v1.6.62/SuperWork-1.6.62-win.1-Windows-x64-Setup.exe) |
+| Mac | Apple 芯片，macOS 13 及以上 | [下载 Mac 安装包](https://github.com/shanewei520/superwork-website/releases/download/v1.6.82/SuperWork-1.6.82-Mac-AppleSilicon.dmg) |
+| Windows | Intel / AMD x64，Windows 10 1809（17763）及以上或 Windows 11 | [下载 Windows 安装包](https://github.com/shanewei520/superwork-website/releases/download/v1.6.82/SuperWork-1.6.82-win.1-Windows-x64-Setup.exe) |
 
 1. 下载对应平台的安装包，按[安装指引](https://shanewei520.github.io/superwork/installation.html)完成安装。
 2. 用本人账号连接需要的邮箱、业务系统、飞书或模型服务，并具备相应内网和业务权限。
 3. 选择工作场景，保存处理规则，开始执行任务。
 
-安装包自带运行环境，复用本机 Google Chrome，不包含开发者个人账号、登录资料或业务数据。签名说明、验证范围及更新内容见[版本说明](https://github.com/shanewei520/superwork-website/releases)。
+安装包自带运行环境，不包含开发者个人账号、登录资料或业务数据。Mac 使用本机 Chrome，Windows 使用本机 Microsoft Edge，网页自动操作需要安装并授权 Playwright 扩展。签名说明、验证范围及更新内容见[版本说明](https://github.com/shanewei520/superwork-website/releases)。
 
 ## 官网与仓库
 
