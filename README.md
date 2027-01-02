@@ -19,12 +19,12 @@
 
 ## 下载与开始使用
 
-当前版本：Mac **1.6.82** / Windows **1.6.82-win.1**。
+当前版本：Mac **1.6.160** / Windows **1.6.160-win.1**。
 
 | 平台 | 系统要求 | 下载 |
 | --- | --- | --- |
-| Mac | Apple 芯片，macOS 13 及以上 | [下载 Mac 安装包](https://github.com/shanewei520/superwork-website/releases/download/v1.6.82/SuperWork-1.6.82-Mac-AppleSilicon.dmg) |
-| Windows | Intel / AMD x64，Windows 10 1809（17763）及以上或 Windows 11 | [下载 Windows 安装包](https://github.com/shanewei520/superwork-website/releases/download/v1.6.82/SuperWork-1.6.82-win.1-Windows-x64-Setup.exe) |
+| Mac | Apple 芯片，macOS 13 及以上 | [下载 Mac 安装包](https://github.com/shanewei520/superwork-website/releases/download/v1.6.160/SuperWork-1.6.160-Mac-AppleSilicon.dmg) |
+| Windows | Intel / AMD x64，Windows 10 1809（17763）及以上或 Windows 11 | [下载 Windows 安装包](https://github.com/shanewei520/superwork-website/releases/download/v1.6.160/SuperWork-1.6.160-win.1-Windows-x64-Setup.exe) |
 
 1. 下载对应平台的安装包，按[安装指引](https://shanewei520.github.io/superwork/installation.html)完成安装。
 2. 用本人账号连接需要的邮箱、业务系统、飞书或模型服务，并具备相应内网和业务权限。
